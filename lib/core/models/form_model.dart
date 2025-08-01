@@ -53,6 +53,7 @@ class FieldProperties {
   final String label;
   final int? minLength;
   final int? maxLength;
+  final bool? multiImage; // ✅ Added
 
   FieldProperties({
     required this.type,
@@ -61,6 +62,7 @@ class FieldProperties {
     required this.label,
     this.minLength,
     this.maxLength,
+    this.multiImage,
   });
 
   factory FieldProperties.fromJson(Map<String, dynamic> json) {
@@ -71,6 +73,8 @@ class FieldProperties {
       label: json['label'],
       minLength: json['minLength'],
       maxLength: json['maxLength'],
+      multiImage: json['multiImage'],
     );
   }
 }
+
